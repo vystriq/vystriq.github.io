@@ -1,0 +1,582 @@
+<title>Vystriq</title>
+<meta name="claude:search" content="Marketing site for Vystriq, a Dubai-based competitor research service for small businesses. Explains the free one-competitor snapshot, the $199 three-competitor snapshot, the $449 report and the $299 a month market monitor, with a sample layout, method and FAQ. Also known as competitor analysis, competitive intelligence, market monitoring.">
+<meta name="claude:viewport-fit-sides" content="cover">
+<meta name="description" content="Vystriq is a Dubai-based service for small businesses: a plain-English cybersecurity basics check and competitor research. Take both and the website build is free. Vystriq is a Dubai-based competitor research service for small businesses. One-page competitor snapshots with dated public sources: a free one-competitor snapshot, a $199 three-competitor snapshot, a $449 report and a $299 a month market monitor.">
+<meta property="og:title" content="Vystriq: competitor research for small businesses">
+<meta property="og:description" content="See what your rivals charge, offer and leave open. Dated public sources on every claim. Free one-competitor snapshot.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=IBM+Plex+Mono:wght@400;500&family=Public+Sans:wght@400;500;600&display=swap">
+<style>
+/* Layout concept: an analyst's briefing note. Ruled sections, a layered sample sheet in the hero, figures set in mono, one amber highlight. */
+:root{
+  --bg:#f3f6f8; --surface:#ffffff; --surface-2:#eef3f6; --ink:#0d1b28; --muted:#47586a; --line:#d6dee5;
+  --accent:#0a6a72; --accent-2:#0e8a94; --accent-ink:#ffffff; --accent-soft:#dcf0f1;
+  --mark:#f2b134; --mark-soft:#fdf0cf; --good:#1c7a4b; --warn:#b4540a;
+  --shadow:0 24px 50px -28px rgba(13,27,40,.5);
+  --grid:rgba(13,27,40,.06);
+  --f-display:"Bricolage Grotesque","Segoe UI",system-ui,sans-serif;
+  --f-body:"Public Sans","Segoe UI",system-ui,sans-serif;
+  --f-mono:"IBM Plex Mono",ui-monospace,Menlo,Consolas,monospace;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#0a141d; --surface:#11212e; --surface-2:#0e1c27; --ink:#e8eef3; --muted:#9db0c0; --line:#23384a;
+  --accent:#4cc3cb; --accent-2:#7fdce2; --accent-ink:#052328; --accent-soft:#12343b;
+  --mark:#f2b134; --mark-soft:#3a2d12; --good:#5fd39a; --warn:#f0a35c;
+  --shadow:0 24px 50px -28px rgba(0,0,0,.8); --grid:rgba(255,255,255,.05); color-scheme:dark;}}
+:root[data-theme="dark"]{
+  --bg:#0a141d; --surface:#11212e; --surface-2:#0e1c27; --ink:#e8eef3; --muted:#9db0c0; --line:#23384a;
+  --accent:#4cc3cb; --accent-2:#7fdce2; --accent-ink:#052328; --accent-soft:#12343b;
+  --mark:#f2b134; --mark-soft:#3a2d12; --good:#5fd39a; --warn:#f0a35c;
+  --shadow:0 24px 50px -28px rgba(0,0,0,.8); --grid:rgba(255,255,255,.05); color-scheme:dark;}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font:400 16px/1.65 var(--f-body);margin:0;-webkit-font-smoothing:antialiased}
+h1,h2,h3{font-family:var(--f-display);line-height:1.08;margin:0;text-wrap:balance;letter-spacing:-.015em}
+p{margin:0}
+a{color:var(--accent)}
+.wrap{max-width:1120px;margin-inline:auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.eyebrow{font:500 12px/1 var(--f-mono);letter-spacing:.14em;text-transform:uppercase;color:var(--accent);display:inline-flex;align-items:center;gap:10px}
+.eyebrow::before{content:"";width:22px;height:2px;background:var(--mark)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;font:600 15px/1 var(--f-body);padding:15px 22px;border-radius:8px;text-decoration:none;border:1px solid transparent;cursor:pointer;transition:transform .15s,box-shadow .15s,filter .15s}
+.btn svg{flex:none}
+.btn-primary{background:var(--accent);color:var(--accent-ink);box-shadow:0 8px 20px -10px var(--accent)}
+.btn-primary:hover{transform:translateY(-1px);filter:brightness(1.07)}
+.btn-ghost{background:var(--surface);color:var(--ink);border-color:var(--line)}
+.btn-ghost:hover{border-color:var(--accent);transform:translateY(-1px)}
+:focus-visible{outline:3px solid var(--mark);outline-offset:2px}
+/* nav */
+.nav{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-block:20px;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:10px;font:800 23px/1 var(--f-display);letter-spacing:-.03em}
+.brand svg{width:30px;height:30px}
+.nav-links{display:flex;gap:26px;flex-wrap:wrap;font-size:14px;align-items:center}
+.nav-links a{color:var(--muted);text-decoration:none}
+.nav-links a:hover{color:var(--ink)}
+.nav-cta{padding:10px 16px!important;font-size:14px!important;color:var(--accent-ink)!important}
+/* hero */
+.hero{position:relative;background:var(--surface);border-bottom:1px solid var(--line);margin-top:calc(-1 * env(safe-area-inset-top,0px));padding-top:calc(env(safe-area-inset-top,0px) + 4px);overflow:hidden;
+  background-image:radial-gradient(var(--grid) 1px,transparent 1px);background-size:22px 22px}
+.hero::before{content:"";position:absolute;inset:-20% -10% auto auto;width:640px;height:640px;background:radial-gradient(closest-side,var(--accent-soft),transparent 70%);opacity:.9;pointer-events:none}
+.hero .wrap{position:relative}
+.hero-grid{display:grid;grid-template-columns:1.02fr .98fr;gap:56px;align-items:center;padding-block:48px 72px}
+.hero h1{font-size:clamp(36px,5.4vw,62px);margin:18px 0 20px;font-weight:800}
+.hero h1 em{font-style:normal;color:var(--accent);position:relative;white-space:nowrap}
+.hero h1 em::after{content:"";position:absolute;left:0;right:0;bottom:.04em;height:.16em;background:var(--mark);opacity:.85;z-index:-1}
+.lede{font-size:19px;color:var(--muted);max-width:50ch}
+.cta-row{display:flex;gap:12px;flex-wrap:wrap;margin:28px 0 16px}
+.fine{font-size:13px;color:var(--muted)}
+.toast{position:fixed;left:50%;bottom:22px;transform:translate(-50%,20px);max-width:min(440px,calc(100vw - 32px));background:#10222a;color:#fff;font:500 14px/1.45 var(--f-body);padding:12px 16px;border-radius:8px;box-shadow:0 8px 30px rgba(0,0,0,.35);opacity:0;pointer-events:none;transition:opacity .2s,transform .2s;z-index:50}
+.toast.on{opacity:1;transform:translate(-50%,0)}
+.mailbox{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-top:6px}
+.mailbox code{font:500 14px var(--f-mono);background:var(--accent-soft);color:var(--ink);padding:7px 11px;border-radius:5px;overflow-wrap:anywhere}
+.mailbox button{font:500 13px var(--f-body);background:var(--surface);border:1px solid var(--line);color:var(--ink);border-radius:5px;padding:7px 11px;cursor:pointer}
+/* layered sample */
+.stack{position:relative;padding:0 0 28px 0;min-width:0}
+.stack::before,.stack::after{content:"";position:absolute;left:18px;right:-14px;height:100%;border:1px solid var(--line);border-radius:12px;background:var(--surface-2);z-index:0}
+.stack::before{top:26px;transform:rotate(1.6deg)}
+.stack::after{top:14px;transform:rotate(.7deg)}
+.sheet{position:relative;z-index:1;background:var(--surface);border:1px solid var(--line);border-radius:12px;box-shadow:var(--shadow);min-width:0}
+.sheet-head{display:flex;justify-content:space-between;gap:10px;align-items:center;padding:16px 20px;border-bottom:1px solid var(--line);flex-wrap:wrap}
+.sheet-head b{font:700 16px var(--f-display)}
+.sheet-head small{display:block;font:400 12px var(--f-mono);color:var(--muted);margin-top:3px}
+.tag{font:500 10.5px var(--f-mono);letter-spacing:.08em;text-transform:uppercase;color:var(--warn);border:1px solid var(--warn);padding:4px 7px;border-radius:4px}
+.sheet-body{padding:8px 20px 20px}
+.tbl{width:100%;border-collapse:collapse;font-size:13.5px}
+.tbl th{font:500 10.5px var(--f-mono);letter-spacing:.1em;text-transform:uppercase;color:var(--muted);text-align:left;padding:12px 6px 8px;border-bottom:1px solid var(--line)}
+.tbl td{padding:11px 6px;border-bottom:1px solid var(--line);vertical-align:middle}
+.tbl td.n,.tbl th.n{text-align:right;font-family:var(--f-mono);font-variant-numeric:tabular-nums}
+.tbl tr:last-child td{border-bottom:0}
+.bar{display:block;height:6px;border-radius:3px;background:var(--surface-2);overflow:hidden;min-width:60px}
+.bar i{display:block;height:100%;background:var(--accent);border-radius:3px}
+.bar.you i{background:var(--mark)}
+.gap{margin-top:12px;background:var(--mark-soft);border-left:3px solid var(--mark);padding:12px 14px;font-size:13.5px;border-radius:0 6px 6px 0}
+.gap b{font:500 10.5px var(--f-mono);letter-spacing:.1em;text-transform:uppercase;display:block;margin-bottom:3px}
+.src{font:400 11.5px var(--f-mono);color:var(--muted);margin-top:12px}
+.scroll-x{overflow-x:auto}
+/* proof strip */
+.strip{background:var(--ink);color:var(--bg)}
+:root[data-theme="dark"] .strip{background:var(--surface-2);color:var(--ink)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .strip{background:var(--surface-2);color:var(--ink)}}
+.strip-in{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0}
+.strip-item{display:flex;gap:12px;align-items:center;padding:22px 20px;border-right:1px solid rgba(255,255,255,.12);min-width:0}
+.strip-item:last-child{border-right:0}
+.strip-item svg{flex:none;color:var(--mark)}
+.strip-item b{display:block;font:700 15px var(--f-display)}
+.strip-item span{font-size:12.5px;opacity:.75;line-height:1.35;display:block}
+/* sections */
+section{padding-block:84px;border-bottom:1px solid var(--line)}
+.sec-head{max-width:64ch;margin-bottom:42px;display:grid;gap:14px}
+.sec-head h2{font-size:clamp(29px,3.8vw,44px);font-weight:800}
+.sec-head p{color:var(--muted);font-size:17.5px}
+.grid3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+.grid2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
+.cell{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:26px;min-width:0;transition:transform .2s,box-shadow .2s,border-color .2s}
+.cell:hover{transform:translateY(-3px);box-shadow:var(--shadow);border-color:var(--accent)}
+.cell h3{font-size:21px;margin-bottom:8px}
+.cell p{color:var(--muted);font-size:15.5px}
+.ico{width:46px;height:46px;border-radius:10px;background:var(--accent-soft);color:var(--accent);display:grid;place-items:center;margin-bottom:16px}
+.cell .k{font:500 11px var(--f-mono);letter-spacing:.12em;text-transform:uppercase;color:var(--accent);display:block;margin-bottom:8px}
+.pain{background:var(--surface);border:1px solid var(--line);border-top:3px solid var(--mark);border-radius:0 0 12px 12px;padding:24px}
+.pain h3{font-size:20px;margin-bottom:8px}
+.pain p{color:var(--muted);font-size:15.5px}
+/* report preview */
+.preview{display:grid;grid-template-columns:1.1fr .9fr;gap:22px;align-items:stretch}
+.panel{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:22px;min-width:0}
+.panel h3{font:700 15px var(--f-display);margin-bottom:4px}
+.panel small{font:400 12px var(--f-mono);color:var(--muted)}
+.map{position:relative;height:210px;margin-top:14px;border:1px solid var(--line);border-radius:8px;background:
+  linear-gradient(var(--line),var(--line)) center/1px 100% no-repeat,linear-gradient(var(--line),var(--line)) center/100% 1px no-repeat,var(--surface-2)}
+.map span{position:absolute;font:500 10px var(--f-mono);color:var(--muted);letter-spacing:.06em;text-transform:uppercase}
+.dot{position:absolute;width:14px;height:14px;border-radius:50%;background:var(--accent);box-shadow:0 0 0 5px var(--accent-soft)}
+.dot.you{background:var(--mark);box-shadow:0 0 0 5px var(--mark-soft)}
+.dot.open{background:transparent;border:2px dashed var(--warn);box-shadow:none;width:44px;height:44px;margin:-15px}
+.legend{display:flex;gap:16px;flex-wrap:wrap;margin-top:12px;font-size:12.5px;color:var(--muted)}
+.legend i{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:6px;background:var(--accent)}
+.legend i.y{background:var(--mark)}
+.todo{margin:14px 0 0;padding:0;list-style:none;display:grid;gap:10px}
+.todo li{display:grid;grid-template-columns:26px 1fr;gap:10px;font-size:14.5px}
+.todo li b{display:grid;place-items:center;width:26px;height:26px;border-radius:50%;background:var(--accent-soft);color:var(--accent);font:600 12px var(--f-mono)}
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border:1px solid var(--line);border-radius:12px;background:var(--surface);overflow:hidden}
+.step{padding:28px;border-right:1px solid var(--line);min-width:0}
+.step:last-child{border-right:0}
+.step .day{font:500 12px var(--f-mono);color:var(--accent);letter-spacing:.1em;text-transform:uppercase}
+.step h3{font-size:21px;margin:10px 0 8px}
+.step p{color:var(--muted);font-size:15.5px}
+.rules{margin:0;padding:0;list-style:none;display:grid;gap:14px}
+.rules li{display:grid;grid-template-columns:22px 1fr;gap:12px;font-size:16px}
+.rules svg{margin-top:3px}
+/* plans */
+.plans{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;align-items:stretch}
+.plan{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:30px;display:flex;flex-direction:column;gap:16px;min-width:0;position:relative}
+.plan.feat{border:2px solid var(--accent);box-shadow:var(--shadow);transform:translateY(-8px)}
+.plan .badge{position:absolute;top:-13px;left:26px;font:500 11px var(--f-mono);letter-spacing:.1em;text-transform:uppercase;color:#1a1405;background:var(--mark);padding:5px 10px;border-radius:4px}
+.plan h3{font-size:23px}
+.plan .for{font-size:14px;color:var(--muted);margin-top:-8px}
+.price{font:800 46px/1 var(--f-display);letter-spacing:-.03em}
+.price small{font:500 14px var(--f-body);color:var(--muted);letter-spacing:0}
+.plan ul{margin:0;padding:0;list-style:none;display:grid;gap:10px;font-size:15px;color:var(--muted)}
+.plan li{display:grid;grid-template-columns:18px 1fr;gap:10px;align-items:start}
+.plan li svg{margin-top:4px}
+.plan .btn{margin-top:auto}
+.free{margin-top:30px;background:var(--accent-soft);border:1px dashed var(--accent);border-radius:12px;padding:24px 26px;display:flex;gap:20px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+.free b{font:700 21px var(--f-display)}
+/* founder */
+.founder{display:grid;grid-template-columns:auto 1fr;gap:28px;align-items:center;background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:30px}
+.avatar{width:84px;height:84px;border-radius:50%;background:var(--accent);color:var(--accent-ink);display:grid;place-items:center;font:800 30px var(--f-display)}
+.founder h3{font-size:22px;margin-bottom:6px}
+.founder p{color:var(--muted);max-width:70ch}
+/* fit */
+.fit h3{font-size:20px;margin-bottom:12px;display:flex;gap:10px;align-items:center}
+.fit ul{margin:0;padding:0;list-style:none;color:var(--muted);font-size:15.5px;display:grid;gap:9px}
+.fit li{display:grid;grid-template-columns:18px 1fr;gap:10px}
+.fit li svg{margin-top:4px}
+/* faq */
+details{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:0 24px;transition:border-color .2s}
+details[open]{border-color:var(--accent)}
+details+details{margin-top:12px}
+summary{cursor:pointer;font:600 17px var(--f-body);padding:20px 0;list-style:none;display:flex;justify-content:space-between;gap:16px;align-items:center}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font:500 22px var(--f-mono);color:var(--accent);flex:none}
+details[open] summary::after{content:"\2212"}
+details p{padding-bottom:20px;color:var(--muted);font-size:16px;max-width:72ch}
+/* closing */
+.closing{background:var(--ink);color:var(--bg);border-bottom:0;position:relative;overflow:hidden}
+.closing::before{content:"";position:absolute;right:-120px;top:-120px;width:480px;height:480px;background:radial-gradient(closest-side,rgba(76,195,203,.28),transparent 70%)}
+.closing .wrap{position:relative}
+:root[data-theme="dark"] .closing{background:var(--surface-2);color:var(--ink)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .closing{background:var(--surface-2);color:var(--ink)}}
+.closing h2{font-size:clamp(30px,4.4vw,50px);font-weight:800;max-width:20ch;margin-bottom:18px}
+.closing p{opacity:.85;max-width:56ch;font-size:18px}
+.closing .eyebrow{color:var(--mark)}
+.closing .mailbox code{background:rgba(255,255,255,.12);color:inherit}
+.closing .mailbox button{background:transparent;color:inherit;border-color:rgba(255,255,255,.3)}
+.closing .btn-primary{background:var(--mark);color:#1a1405;box-shadow:none}
+.closing .btn-ghost{background:transparent;color:inherit;border-color:rgba(255,255,255,.35)}
+footer{padding-block:30px;font-size:13px;color:var(--muted)}
+footer .wrap{display:flex;gap:16px;justify-content:space-between;flex-wrap:wrap}
+.theme{background:none;border:1px solid var(--line);color:var(--muted);border-radius:6px;font:500 12px var(--f-body);padding:7px 11px;cursor:pointer}
+@media (max-width:900px){
+  .hero-grid{grid-template-columns:1fr;gap:40px;padding-block:28px 56px}
+  .stack{padding-right:14px}
+  .grid3,.plans,.steps,.grid2,.preview{grid-template-columns:1fr}
+  .strip-in{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .strip-item{border-bottom:1px solid rgba(255,255,255,.12)}
+  .strip-item:nth-child(2n){border-right:0}
+  .step{border-right:0;border-bottom:1px solid var(--line)}
+  .step:last-child{border-bottom:0}
+  .plan.feat{transform:none}
+  .founder{grid-template-columns:1fr}
+  section{padding-block:56px}
+  .nav-links a:not(.nav-cta){display:none}
+}
+@media (prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
+</style>
+
+<div class="hero">
+  <div class="wrap">
+    <nav class="nav" aria-label="Main">
+      <div class="brand">
+        <svg viewBox="0 0 32 32" fill="none" aria-hidden="true"><rect width="32" height="32" rx="8" fill="var(--accent)"/><path d="M8 9l8 14 8-14" stroke="var(--accent-ink)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><circle cx="16" cy="9" r="2.4" fill="var(--mark)"/></svg>
+        Vystriq
+      </div>
+      <div class="nav-links">
+        <a href="#problem">Why it matters</a><a href="#get">What you get</a><a href="#how">How it works</a><a href="#plans">Plans</a><a href="#cyber">Cybersecurity</a><a href="#faq">FAQ</a>
+        <a class="btn btn-primary nav-cta" href="mailto:vystriq@gmail.com?subject=Free%20competitor%20snapshot">Free snapshot</a>
+      </div>
+    </nav>
+    <div class="hero-grid">
+      <div>
+        <span class="eyebrow">Cybersecurity basics and competitor research</span>
+        <h1>Stay safe online. See what your rivals <em>leave open</em>.</h1>
+        <p class="lede">Two clear services for small businesses. A plain-English cybersecurity check that shows what to fix first, and a one-page competitor snapshot with dated public sources. Choose one, or take both and get your website built free.</p>
+        <div class="cta-row">
+          <a class="btn btn-primary" href="mailto:vystriq@gmail.com?subject=Free%20competitor%20snapshot&body=Hi%20Shifa%2C%20please%20send%20me%20a%20free%20snapshot.%20My%20business%3A%20">Get a free snapshot
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+          <a class="btn btn-ghost" href="#cyber">Cybersecurity check</a>
+          <a class="btn btn-ghost" href="#plans">Plans and prices</a>
+        </div>
+        <div class="mailbox"><span class="fine">Or write to</span><code id="mail1">vystriq@gmail.com</code><button type="button" data-copy="mail1">Copy</button></div>
+        <p class="fine" style="margin-top:12px">The free snapshot covers one competitor. No card, no commitment.</p>
+      </div>
+      <div class="stack">
+        <div class="sheet" aria-label="Illustrated sample of a snapshot page">
+          <div class="sheet-head"><div><b>Competitor snapshot</b><small>Example Coffee Co. vs 3 rivals</small></div><span class="tag">Layout sample · invented figures</span></div>
+          <div class="sheet-body">
+            <div class="scroll-x">
+            <table class="tbl">
+              <thead><tr><th>Business</th><th>Entry price</th><th class="n">$</th><th>Offer to watch</th></tr></thead>
+              <tbody>
+                <tr><td>You</td><td><span class="bar you"><i style="width:62%"></i></span></td><td class="n">24</td><td>Loyalty card</td></tr>
+                <tr><td>Rival A</td><td><span class="bar"><i style="width:48%"></i></span></td><td class="n">19</td><td>Free delivery over $40</td></tr>
+                <tr><td>Rival B</td><td><span class="bar"><i style="width:84%"></i></span></td><td class="n">32</td><td>Bundles a subscription</td></tr>
+                <tr><td>Rival C</td><td><span class="bar"><i style="width:58%"></i></span></td><td class="n">22</td><td>No contract</td></tr>
+              </tbody>
+            </table>
+            </div>
+            <div class="gap"><b>Gap you can use</b>No rival lists a flat-price starter bundle. A clear one would stand out.</div>
+            <p class="src">Source: each business's public pricing page, captured and dated in the full page.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<section id="two" style="padding-block:48px">
+  <div class="wrap">
+    <div class="grid2">
+      <div class="cell"><span class="k">1. Cybersecurity basics</span><h3>Is your business easy to hack?</h3><p>Answer simple questions about your email, passwords, backups and staff devices, about 30 minutes, no technical knowledge. You get a short report: what to fix first, then a 30-day and 90-day to-do list. We never touch your computers or accounts.</p><p style="margin-top:14px"><a class="btn btn-primary" href="#cyber">See the cybersecurity check</a></p></div>
+      <div class="cell"><span class="k">2. Competitor research</span><h3>What do your rivals charge and offer?</h3><p>A one-page snapshot of your competitors' prices, packages and gaps, with a dated public source for every claim. Your first one-competitor snapshot is free.</p><p style="margin-top:14px"><a class="btn btn-ghost" href="#plans">See plans and prices</a></p></div>
+    </div>
+    <p class="fine" style="margin-top:18px"><b>Choose either service. Take both and your professional website build is free.</b> Up to 5 pages, mobile-ready; domain and hosting are yours. Details are in writing before you agree.</p>
+  </div>
+</section>
+
+<div class="strip">
+  <div class="wrap">
+    <div class="strip-in">
+      <div class="strip-item"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 5h16v14H4z M8 3v4 M16 3v4 M4 10h16" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><div><b>Dated sources</b><span>On every claim, open and check</span></div></div>
+      <div class="strip-item"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="1.8"/><path d="M12 7v5l3 2" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg><div><b>3 business days</b><span>From brief to finished page</span></div></div>
+      <div class="strip-item"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 3v18 M7 7h7a3 3 0 010 6H9a3 3 0 000 6h8" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg><div><b>Fixed price</b><span>Published up front, no surprises</span></div></div>
+      <div class="strip-item"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 12a8 8 0 0114-5l2-2v6h-6l2.2-2.2A5 5 0 007 12 M20 12a8 8 0 01-14 5l-2 2v-6h6l-2.2 2.2A5 5 0 0017 12" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg><div><b>One revision</b><span>Included in every paid plan</span></div></div>
+    </div>
+  </div>
+</div>
+
+<section id="problem">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">The buyer's problem</span>
+      <h2>You are busy running the business. Your rivals are not standing still.</h2>
+      <p>Most owners know roughly what competitors do. Few have it written down, compared side by side, with proof. That is when prices drift and offers get copied without anyone noticing.</p>
+    </div>
+    <div class="grid3">
+      <div class="pain"><h3>You guess your pricing</h3><p>Without a side-by-side view it is hard to tell whether you are leaving margin on the table or pricing yourself out.</p></div>
+      <div class="pain"><h3>You hear about changes late</h3><p>A rival adds a bundle or a free trial. You find out when a customer mentions it.</p></div>
+      <div class="pain"><h3>Doing it yourself takes days</h3><p>Pages, price lists, packages, wording, screenshots, dates. It is exactly the work that slides to next week.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="get">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">What you receive</span>
+      <h2>One clear page per competitor. Plain English, not a data dump.</h2>
+      <p>You pick the rivals. We do the checking and write down what it means for you.</p>
+    </div>
+    <div class="grid2">
+      <div class="cell"><div class="ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h10" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></div><span class="k">Pricing</span><h3>Side-by-side price matrix</h3><p>Entry prices, tiers, setup and renewal terms, taken from public pages and dated.</p></div>
+      <div class="cell"><div class="ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M3 8l9-5 9 5v8l-9 5-9-5z M3 8l9 5 9-5 M12 13v8" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg></div><span class="k">Packaging</span><h3>What is bundled and what is extra</h3><p>Included services, add-ons, guarantees and trial terms, so you compare like for like.</p></div>
+      <div class="cell"><div class="ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="12" r="4" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="12" r="1" fill="currentColor"/></svg></div><span class="k">Positioning</span><h3>How they present themselves</h3><p>The promise on their home page, who they target, and the words they lean on.</p></div>
+      <div class="cell"><div class="ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 20V10 M10 20V4 M16 20v-8 M22 20H2" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></div><span class="k">Gaps</span><h3>Three things you could do next</h3><p>Openings the competitors leave: an offer nobody makes, a segment they ignore, a price point that is empty.</p></div>
+    </div>
+
+    <div class="preview" style="margin-top:28px">
+      <div class="panel">
+        <h3>Positioning map</h3><small>Illustration · invented placement</small>
+        <div class="map" aria-hidden="true">
+          <span style="left:8px;top:6px">Premium</span><span style="left:8px;bottom:6px">Budget</span><span style="right:8px;bottom:6px">Basic</span><span style="right:8px;top:6px">Full service</span>
+          <i class="dot" style="left:20%;top:62%"></i><i class="dot" style="left:74%;top:24%"></i><i class="dot" style="left:60%;top:70%"></i>
+          <i class="dot you" style="left:38%;top:34%"></i><i class="dot open" style="left:16%;top:16%"></i>
+        </div>
+        <div class="legend"><span><i></i>Rival</span><span><i class="y"></i>You</span><span style="color:var(--warn)">Dashed circle: empty space</span></div>
+      </div>
+      <div class="panel">
+        <h3>Your three next moves</h3><small>Illustration · example wording</small>
+        <ul class="todo">
+          <li><b>1</b><span>Lead with a fixed starter price. Two of three rivals hide theirs.</span></li>
+          <li><b>2</b><span>Match the free-delivery threshold, or beat it on speed.</span></li>
+          <li><b>3</b><span>Own the empty "premium but simple" corner on the map.</span></li>
+        </ul>
+        <p class="fine" style="margin-top:16px">The real page is built from your competitors and cites its sources.</p>
+      </div>
+    </div>
+    <p class="fine" style="margin-top:22px">The Monthly Market Monitor repeats this every month for up to five competitors and flags price and offer changes, new launches and a short list of actions.</p>
+  </div>
+</section>
+
+<section id="how">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">How it works</span>
+      <h2>Three steps, three business days.</h2>
+    </div>
+    <div class="steps">
+      <div class="step"><span class="day">Day 0</span><h3>You name the rivals</h3><p>Send up to three competitors, or ask us to pick the closest ones. A two-line note about your business is enough.</p></div>
+      <div class="step"><span class="day">Days 1 to 3</span><h3>We research and verify</h3><p>We read their public pages, record what we find with the date, and mark anything we could not confirm.</p></div>
+      <div class="step"><span class="day">Day 3</span><h3>You get the page</h3><p>A clean report with the matrix, the gaps and sources. One revision is included if you want a point sharpened.</p></div>
+    </div>
+
+    <div class="grid2" style="margin-top:44px">
+      <div>
+        <h3 style="font-size:26px;margin-bottom:18px">Why you can rely on it</h3>
+        <ul class="rules">
+          <li><svg width="20" height="20" viewBox="0 0 18 18" fill="none" aria-hidden="true"><path d="M3 9.5l4 4 8-9" stroke="var(--good)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Built on public information, gathered openly from company websites, price lists and public pages.</span></li>
+          <li><svg width="20" height="20" viewBox="0 0 18 18" fill="none" aria-hidden="true"><path d="M3 9.5l4 4 8-9" stroke="var(--good)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>A dated source next to every claim, so you can open the page and see it.</span></li>
+          <li><svg width="20" height="20" viewBox="0 0 18 18" fill="none" aria-hidden="true"><path d="M3 9.5l4 4 8-9" stroke="var(--good)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Every finding is checked. Anything we could not confirm is clearly marked, so you can rely on the rest.</span></li>
+          <li><svg width="20" height="20" viewBox="0 0 18 18" fill="none" aria-hidden="true"><path d="M3 9.5l4 4 8-9" stroke="var(--good)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Research and analysis: we tell you what we found and what it suggests, so you can decide your next move.</span></li>
+          <li><svg width="20" height="20" viewBox="0 0 18 18" fill="none" aria-hidden="true"><path d="M3 9.5l4 4 8-9" stroke="var(--good)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>A fixed price, published up front, with one revision included.</span></li>
+        </ul>
+      </div>
+      <div class="cell" style="align-self:start">
+        <div class="ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="1.8"/><path d="M12 7v5l3 2" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></div>
+        <span class="k">Why VYSTRIQ</span>
+        <h3>Hours of research, done for you.</h3>
+        <p>Finding the pages, capturing prices with dates, comparing like for like and writing down the gaps usually takes several hours per competitor. You get that as one page, for a fixed price, in three business days.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="plans">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">Plans and prices</span>
+      <h2>Start free. Pay a fixed price only if it is useful.</h2>
+      <p>Prices in US dollars. Each paid plan is paid in full before work starts, by PayPal.</p>
+    </div>
+    <div class="plans">
+      <div class="plan feat">
+        <span class="badge">Best place to start</span>
+        <h3>Competitor Snapshot</h3>
+        <p class="for">Quick, sourced answer on three rivals.</p>
+        <div class="price">$199 <small>one time</small></div>
+        <ul>
+          <li><svg width="18" height="18" viewBox="0 0 18 18" fill="none"><path d="M3 9.5l4 4 8-9" stroke="var(--accent)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>3 competitors you choose</li>
+          <li><svg width="18" height="18" viewBox="0 0 18 18" fill="none"><path d="M3 9.5l4 4 8-9" stroke="var(--accent)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>Pricing, packaging, positioning, gaps</li>
+          <li><svg width="18" height="18" viewBox="0 0 18 18" fill="none"><path d="M3 9.5l4 4 8-9" stroke="var(--accent)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>Dated source for every claim</li>
+          <li><svg width="18" height="18" viewBox="0 0 18 18" fill="none"><path d="M3 9.5l4 4 8-9" stroke="var(--accent)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>Delivered in 3 business days</li>
+          <li><svg width="18" height="18" viewBox="0 0 18 18" fill="none"><path d="M3 9.5l4 4 8-9" stroke="var(--accent)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>One revision included</li>
+        </ul>
+        <a class="btn btn-primary" href="https://www.paypal.com/ncp/payment/PLB-35XTUN2W3WXM" target="_blank" rel="noopener">Start the $199 snapshot</a>
+      </div>
+      <div class="plan">
+        <h3>Competitor Intelligence Report</h3>
+        <p class="for">A wider view of your market.</p>
+        <div class="price">$449 <small>one time</small></div>
+        <ul>
+          <li><svg width="18" height="18" viewBox="0 0 18 18" fill="none"><path d="M3 9.5l4 4 8-9" stroke="var(--accent)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>5 competitors</li>
+          <li><svg width="18" height="18" viewBox="0 0 18 18" fill="none"><path d="M3 9.5l4 4 8-9" stroke="var(--accent)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>Everything in the snapshot</li>
+          <li><svg width="18" height="18" viewBox="0 0 18 18" fill="none"><path d="M3 9.5l4 4 8-9" stroke="var(--accent)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>Wider comparison and action list</li>
+          <li><svg width="18" height="18" viewBox="0 0 18 18" fill="none"><path d="M3 9.5l4 4 8-9" stroke="var(--accent)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>Delivered in 5 business days</li>
+          <li><svg width="18" height="18" viewBox="0 0 18 18" fill="none"><path d="M3 9.5l4 4 8-9" stroke="var(--accent)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>One revision included</li>
+        </ul>
+        <a class="btn btn-ghost" href="mailto:vystriq@gmail.com?subject=Competitor%20Intelligence%20Report">Ask about the report</a>
+      </div>
+      <div class="plan">
+        <h3>Monthly Market Monitor</h3>
+        <p class="for">Stay ahead of changes, every month.</p>
+        <div class="price">$299 <small>per month</small></div>
+        <ul>
+          <li><svg width="18" height="18" viewBox="0 0 18 18" fill="none"><path d="M3 9.5l4 4 8-9" stroke="var(--accent)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>Up to 5 competitors</li>
+          <li><svg width="18" height="18" viewBox="0 0 18 18" fill="none"><path d="M3 9.5l4 4 8-9" stroke="var(--accent)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>Monthly update on price and offer changes</li>
+          <li><svg width="18" height="18" viewBox="0 0 18 18" fill="none"><path d="M3 9.5l4 4 8-9" stroke="var(--accent)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>New launches flagged</li>
+          <li><svg width="18" height="18" viewBox="0 0 18 18" fill="none"><path d="M3 9.5l4 4 8-9" stroke="var(--accent)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>Short summary with actions</li>
+        </ul>
+        <a class="btn btn-ghost" href="mailto:vystriq@gmail.com?subject=Monthly%20Market%20Monitor">Ask about the monitor</a>
+      </div>
+    </div>
+    <div class="sec-head" style="margin-top:56px;margin-bottom:26px"><span class="eyebrow">Cybersecurity and combined packages</span><h2 style="font-size:clamp(26px,3.2vw,36px)">Choose cybersecurity, or take both and your website is free.</h2></div>
+    <div class="grid2">
+      <div class="plan">
+        <span class="badge">Early access</span>
+        <h3>Cybersecurity Basics and Readiness Review</h3>
+        <p class="for">A plain-English check of your everyday security.</p>
+        <div class="price">$149 <small>one-time payment, no monthly fees. Early-access price; the regular price will be $249.</small></div>
+        <ul>
+          <li><svg width="18" height="18" viewBox="0 0 18 18" fill="none"><path d="M3 9.5l4 4 8-9" stroke="var(--accent)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>A questionnaire of about 36 simple questions, around 30 minutes</li>
+          <li><svg width="18" height="18" viewBox="0 0 18 18" fill="none"><path d="M3 9.5l4 4 8-9" stroke="var(--accent)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>A written report with your most urgent fixes first</li>
+          <li><svg width="18" height="18" viewBox="0 0 18 18" fill="none"><path d="M3 9.5l4 4 8-9" stroke="var(--accent)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>A simple 30-day and 90-day action plan</li>
+          <li><svg width="18" height="18" viewBox="0 0 18 18" fill="none"><path d="M3 9.5l4 4 8-9" stroke="var(--accent)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>Sources from recognised public guidance for every recommendation</li>
+          <li><svg width="18" height="18" viewBox="0 0 18 18" fill="none"><path d="M3 9.5l4 4 8-9" stroke="var(--accent)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>One clarification revision included</li>
+          <li><svg width="18" height="18" viewBox="0 0 18 18" fill="none"><path d="M3 9.5l4 4 8-9" stroke="var(--accent)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>We never access your systems, passwords or accounts</li>
+        </ul>
+        <a class="btn btn-primary" href="mailto:vystriq@gmail.com?subject=Cybersecurity%20readiness%20review">Ask for early access</a>
+      </div>
+      <div class="plan feat">
+        <span class="badge">Best value</span>
+        <h3>Both services, website build free</h3>
+        <p class="for">Competitor Snapshot plus the Cybersecurity Review.</p>
+        <div class="price">$348 <small>one-time payment ($199 + $149 early access), no monthly fees, website build $0</small></div>
+        <ul>
+          <li><svg width="18" height="18" viewBox="0 0 18 18" fill="none"><path d="M3 9.5l4 4 8-9" stroke="var(--accent)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>The 3-competitor snapshot and the cybersecurity review</li>
+          <li><svg width="18" height="18" viewBox="0 0 18 18" fill="none"><path d="M3 9.5l4 4 8-9" stroke="var(--accent)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>Your professional website built at no cost: up to 5 pages, mobile-ready, search basics</li>
+          <li><svg width="18" height="18" viewBox="0 0 18 18" fill="none"><path d="M3 9.5l4 4 8-9" stroke="var(--accent)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>One revision round on the website</li>
+          <li><svg width="18" height="18" viewBox="0 0 18 18" fill="none"><path d="M3 9.5l4 4 8-9" stroke="var(--accent)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>Website delivered within 10 business days after we receive your content, as files or placed on hosting you own</li>
+          <li><svg width="18" height="18" viewBox="0 0 18 18" fill="none"><path d="M3 9.5l4 4 8-9" stroke="var(--accent)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>Domain, hosting and other third-party costs are yours, explained in writing before you agree</li>
+        </ul>
+        <a class="btn btn-primary" href="mailto:vystriq@gmail.com?subject=Both%20services%20and%20free%20website">Ask about both</a>
+      </div>
+    </div>
+    <div class="free">
+      <div><b>Try it first: a free one-competitor snapshot.</b><p class="fine" style="margin-top:4px">Tell us your business and one rival. You decide afterwards whether you want more.</p></div>
+      <a class="btn btn-primary" href="mailto:vystriq@gmail.com?subject=Free%20competitor%20snapshot">Request the free snapshot</a>
+    </div>
+  </div>
+</section>
+
+<section id="sample">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">See the standard of work</span>
+      <h2>A real sample, built only from public pages.</h2>
+      <p>This demonstration compares four time-tracking tools using their own pricing pages. It was not commissioned by any of them. Every figure has a dated source.</p>
+    </div>
+    <a class="btn btn-ghost" href="https://claude.ai/artifact/G7ErpgaRcUpTjQEAYH795y" target="_blank" rel="noopener">Open the sample competitor snapshot</a>
+  </div>
+</section>
+
+<section id="cyber">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">New: Cybersecurity basics</span>
+      <h2>Find out if your business is easy to hack, in plain English.</h2>
+      <p>One locked email account or one lost file can stop a small business for days. Answer simple questions about your email, passwords, backups and staff devices, about 30 minutes, no technical knowledge needed. You get a short report: what to fix first, then a simple 30-day and 90-day to-do list. We open it to a limited number of early-access businesses first.</p>
+    </div>
+    <div class="grid2">
+      <div class="panel">
+        <h3>What you get</h3>
+        <p>You answer a questionnaire about how your business handles passwords, sign-in, backups, updates and staff habits. We compare your answers with published guidance from recognised public bodies and send a written report with your most urgent fixes first, practical next steps, and sources for every recommendation.</p>
+      </div>
+      <div class="panel">
+        <h3>What it is not</h3>
+        <p>It is not penetration testing, vulnerability scanning, a technical security audit, a certification, incident response or a guarantee of protection. We never access your systems and never ask for passwords or codes. Findings rest on your answers and the published guidance, and the review has not yet been independently reviewed by a qualified cybersecurity professional.</p>
+      </div>
+    </div>
+    <div class="free" style="margin-top:28px">
+      <div><b>Want a place in the early-access group?</b><p class="fine" style="margin-top:4px">Write to us and we will send the price and the questionnaire before you pay anything.</p></div>
+      <a class="btn btn-primary" href="mailto:vystriq@gmail.com?subject=Cybersecurity%20readiness%20review">Ask for early access</a>
+    </div>
+    <div class="free" style="margin-top:20px">
+      <div><b>Choose one service, or take both and get your website built free.</b><p class="fine" style="margin-top:4px">Buy a competitor plan and the cybersecurity review together and the website build costs nothing: up to 5 pages, mobile-ready, search basics, one revision round, delivered within 10 business days after we receive your content, as files or placed on hosting you own. Domain, hosting and other third-party costs are yours and are explained in writing before you agree.</p></div>
+      <a class="btn btn-primary" href="mailto:vystriq@gmail.com?subject=Both%20services%20and%20free%20website">Ask about both</a>
+    </div>
+    <div id="combined-offer" hidden>
+      <!-- HELD: combined offer. Show only after the CEO approves the cybersecurity service and it is ready to deliver. Text: When you purchase both a qualifying Business Intelligence service and the Cybersecurity Basics and Readiness Review, professional website development carries a zero development fee. Up to 5 pages, mobile layout, basic search metadata, one revision round, delivered within 10 business days after we receive your content, as files or placed on hosting you own. Domain, hosting, paid themes, plugins and other third-party costs are not included and are disclosed before you agree. -->
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="founder">
+      <div class="avatar" aria-hidden="true">SA</div>
+      <div>
+        <span class="eyebrow">Who you deal with</span>
+        <h3 style="margin-top:10px">Shifa Ansari, Vystriq, Dubai</h3>
+        <p>Vystriq is a small, independent research service. You write to one person, you get a direct answer, and you always know what is included before you pay.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="wrap">
+    <div class="sec-head"><span class="eyebrow">Questions</span><h2>What owners usually ask first.</h2></div>
+    <details><summary>Is the free snapshot really free?</summary><p>Yes. You get one competitor, one page, with dated sources. There is no card and no obligation. If it is useful, the three-competitor snapshot is $199.</p></details>
+    <details><summary>Where does the information come from?</summary><p>Public sources only: the competitor's own website and other public pages. Each claim is dated and linked, and anything we could not confirm is marked as such.</p></details>
+    <details><summary>What can I expect from the report?</summary><p>Verified facts, a clear comparison and next steps you can act on, with a dated source for every claim. How you use them is up to you.</p></details>
+    <details><summary>What happens after I pay?</summary><p>You send the competitors and a short note about your business. We deliver the page within three business days (five for the full report), with one revision included.</p></details>
+    <details><summary>How do I pay, and what if something is missing?</summary><p>Payment is by PayPal, in full before work begins. If something in the page is unclear or missing, the included revision covers it. Anything outside the agreed scope, such as extra competitors, is quoted separately before we start.</p></details>
+    <details><summary>Do you only work with certain countries or industries?</summary><p>No. Work is done online, in English, for small businesses anywhere. We are based in Dubai.</p></details>
+    <details><summary>Can I ask for something that is not listed?</summary><p>Yes. Tell us what you need. If several clients ask for the same thing, we add it to the packages.</p></details>
+  </div>
+</section>
+
+<section class="closing">
+  <div class="wrap">
+    <span class="eyebrow">Ready when you are</span>
+    <h2 style="margin-top:14px">Know your market before your next pricing decision.</h2>
+    <p>Send us one competitor and a line about your business. You will get a free, sourced snapshot.</p>
+    <div class="cta-row">
+      <a class="btn btn-primary" href="mailto:vystriq@gmail.com?subject=Free%20competitor%20snapshot">Get my free snapshot</a>
+      <a class="btn btn-ghost" href="https://www.paypal.com/ncp/payment/PLB-35XTUN2W3WXM" target="_blank" rel="noopener">Start the $199 snapshot</a>
+    </div>
+    <div class="mailbox"><span class="fine" style="color:inherit;opacity:.8">Email</span><code id="mail2">vystriq@gmail.com</code><button type="button" data-copy="mail2">Copy</button></div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div>Vystriq · run by Shifa Ansari · Al Barsha, Dubai, United Arab Emirates<br>We contact businesses using their publicly published business address. Reply "no thanks" and we will not contact you again. Terms in short: paid plans are paid in full before work starts; one revision is included; extra competitors or work outside the agreed scope are quoted before we start; we report what public sources show and do not promise business results; the Cybersecurity review is questionnaire-based and is not a test, audit or certification.</div>
+    <button class="theme" type="button" id="themeBtn">Switch theme</button>
+  </div>
+</footer>
+
+<script>
+document.querySelectorAll('[data-copy]').forEach(function(b){
+  b.addEventListener('click',function(){
+    var el=document.getElementById(b.getAttribute('data-copy'));
+    var txt=el.textContent;
+    function sel(){var r=document.createRange();r.selectNodeContents(el);var s=getSelection();s.removeAllRanges();s.addRange(r);b.textContent='Selected';}
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(txt).then(function(){b.textContent='Copied';setTimeout(function(){b.textContent='Copy'},1600)},sel);
+    }else{sel();}
+  });
+});
+/* Some viewers (embedded frames, in-app previews) block mailto: links.
+   There, copy the address and say so instead of showing a browser error. */
+(function(){
+  var embedded=false;
+  try{embedded=window.self!==window.top;}catch(e){embedded=true;}
+  var addr='vystriq@gmail.com',t;
+  var toast=document.createElement('div');
+  toast.className='toast';toast.setAttribute('role','status');
+  document.body.appendChild(toast);
+  function show(msg){toast.textContent=msg;toast.classList.add('on');clearTimeout(t);t=setTimeout(function(){toast.classList.remove('on')},4200);}
+  document.querySelectorAll('a[href^="mailto:"]').forEach(function(a){
+    a.addEventListener('click',function(e){
+      if(!embedded)return;
+      e.preventDefault();
+      var done=function(){show('Email address copied: '+addr+'. Paste it into your mail app and write "free snapshot".');};
+      var fail=function(){show('Please email us at '+addr+' and write "free snapshot".');};
+      if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(addr).then(done,fail);}else{fail();}
+    });
+  });
+})();
+document.getElementById('themeBtn').addEventListener('click',function(){
+  var r=document.documentElement;
+  var dark=r.getAttribute('data-theme')?r.getAttribute('data-theme')==='dark':matchMedia('(prefers-color-scheme: dark)').matches;
+  r.setAttribute('data-theme',dark?'light':'dark');
+});
+</script>
