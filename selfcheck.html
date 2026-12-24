@@ -1,0 +1,29 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Free 4-minute cybersecurity self-check | Vystriq</title><meta name="description" content="Answer 10 plain-English questions and get your cybersecurity basics score and your 3 weakest areas. Free, nothing is stored."><link rel="canonical" href="https://vystriq.github.io/selfcheck.html"><style>body{font-family:system-ui,Arial,sans-serif;max-width:720px;margin:0 auto;padding:24px 16px;line-height:1.55;color:#13262b;background:#fff}h1,h2{color:#0b4f5c}a{color:#0b6e80}.q{border:1px solid #cfe3e6;border-radius:10px;padding:12px 16px;margin:12px 0}.q p{margin:0 0 8px;font-weight:600}label{margin-right:18px;cursor:pointer}button{background:#0b4f5c;color:#fff;border:0;border-radius:8px;padding:12px 22px;font-size:16px;cursor:pointer}#res{display:none;background:#eef7f8;border-radius:12px;padding:16px 20px;margin-top:20px}.big{font-size:40px;font-weight:700;color:#0b4f5c}small{color:#4a6a70}</style></head><body><p><a href="https://vystriq.github.io/">&larr; Vystriq home</a></p><h1>Free 4-minute cybersecurity self-check</h1><p>Ten plain-English questions. You get a score and your three weakest areas. Nothing you click is sent or stored anywhere.</p><form id="f"></form><p><button type="button" id="go">Show my score</button></p><div id="res"><div class="big" id="score"></div><p id="msg"></p><h2>Your 3 weakest areas</h2><ol id="weak"></ol><h2>Want the full picture?</h2><p>The full Vystriq check is 36 questions in plain English and takes about 30 minutes. You get a short report with the most urgent fixes first, plus a 30-day and 90-day plan. Early-access price: $149 one time. To start, email <a href="mailto:vystriq@gmail.com?subject=Full%20security%20check">vystriq@gmail.com</a>.</p><p><small>This is a quick self-check, not a security test, audit or certification. Vystriq never asks for your passwords or access to your systems.</small></p></div><script>
+var Q=[
+['Passwords','Does every important account (email, banking, accounting software) have its own different password?','Use a different password for each important account. A password manager makes this easy.'],
+['Passwords','Is two-step login (a code or app approval) switched on for your email?','Turn on two-step login for your email first, because email can reset every other account.'],
+['Passwords','Is two-step login switched on for banking and accounting or customer systems?','Turn on two-step login for banking and the systems that hold customer or financial data.'],
+['Email and scams','Does your team know to double-check unexpected requests for payment or bank detail changes by phone?','Agree one simple rule: any change of bank details or urgent payment request is confirmed by a phone call.'],
+['Email and scams','Do you know what to do if someone clicks a suspicious link (who to tell, what to change)?','Write a 5-line plan: who to tell, which passwords to change first, and who to call.'],
+['Devices and updates','Are computers and phones set to install updates automatically?','Switch on automatic updates for computers, phones and browsers.'],
+['Devices and updates','Do laptops and phones have a screen lock, and can you wipe a lost device?','Set a screen lock on every device and enable find-and-wipe for lost phones and laptops.'],
+['Backups','Is your important business data backed up automatically at least weekly?','Set up an automatic backup of your important files, ideally to a separate place.'],
+['Backups','Have you ever tried restoring a file from the backup to check it works?','Test a restore once. A backup you have never tested may not work when you need it.'],
+['People and access','When someone leaves, do you remove their access to email and systems the same day?','Keep a short list of who has access to what, and remove access the day someone leaves.']
+];
+var f=document.getElementById('f');
+Q.forEach(function(q,i){var d=document.createElement('div');d.className='q';d.innerHTML='<p>'+(i+1)+'. '+q[1]+'</p><label><input type="radio" name="q'+i+'" value="1"> Yes</label><label><input type="radio" name="q'+i+'" value="0"> No</label><label><input type="radio" name="q'+i+'" value="0"> Not sure</label>';f.appendChild(d);});
+document.getElementById('go').addEventListener('click',function(){
+var yes=0,miss={},answered=0;
+Q.forEach(function(q,i){var c=document.querySelector('input[name=q'+i+']:checked');if(c){answered++;if(c.value==='1'){yes++;}else{miss[i]=1;}}});
+if(answered<Q.length){alert('Please answer all 10 questions.');return;}
+document.getElementById('score').textContent=yes+' / 10';
+var m=yes>=9?'Strong basics. Keep them up to date.':(yes>=6?'A decent start, with some gaps worth closing.':'Several basic gaps. The good news is most are quick to fix.');
+document.getElementById('msg').textContent=m;
+var ul=document.getElementById('weak');ul.innerHTML='';
+var idx=Object.keys(miss).slice(0,3);
+if(!idx.length){ul.innerHTML='<li>None found in these 10 questions.</li>';}
+idx.forEach(function(i){var li=document.createElement('li');li.innerHTML='<strong>'+Q[i][0]+':</strong> '+Q[i][2];ul.appendChild(li);});
+var r=document.getElementById('res');r.style.display='block';r.scrollIntoView();
+});
+</script></body></html>
